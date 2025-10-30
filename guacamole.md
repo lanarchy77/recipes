@@ -2,4 +2,3 @@
 - avocado
 - lime
 - salt
-- jalapeno
